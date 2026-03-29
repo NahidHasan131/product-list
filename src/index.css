@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.PhotoView-Slider__Backdrop {
+  background: rgba(0, 0, 0, 0.4) !important;
+}
